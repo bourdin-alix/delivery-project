@@ -1,4 +1,5 @@
 import { transitions } from '../../design-system/tokens';
+import { Logo } from '../../design-system';
 
 const navLinks = [
   { href: '#services', label: 'Services' },
@@ -12,13 +13,12 @@ export default function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 bg-black/20 backdrop-blur-sm z-50">
       <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
-        <a href="#" className="block group">
-          <img
-            src="/images/logo.png"
-            alt="Stanislas logo"
-            className="h-20 w-auto drop-shadow-2xl brightness-0 invert group-hover:brightness-100 group-hover:invert-0 transition-[filter] duration-300"
-          />
-        </a>
+        <Logo
+          size="md"
+          color="white"
+          hoverEffect="colorChange"
+          href="#"
+        />
 
         <ul className="hidden md:flex gap-8 text-md font-medium text-white">
           {navLinks.map((link) => (

@@ -1,4 +1,4 @@
-import { Container } from '../../design-system';
+import { Container, Logo } from '../../design-system';
 import { transitions, typography } from '../../design-system/tokens';
 import { FOOTER_LINKS, FOOTER_CONTACT, COMPANY_INFO } from '../../constants/footer';
 
@@ -6,17 +6,25 @@ export default function Footer() {
   return (
     <footer className="bg-gray-900 text-gray-300 py-8">
       <Container>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
           {/* À propos */}
-          <div>
-            <h3 className={`${typography.heading.h4} text-white mb-4`}>
-              {COMPANY_INFO.name}
-            </h3>
+          <div className="h-full">
+            <div className="flex items-center gap-3 mb-4">
+              <Logo
+                size="sm"
+                color="white"
+                hoverEffect="colorChange"
+                href="#"
+              />
+              <h3 className={`${typography.heading.h4} text-white`}>
+                {COMPANY_INFO.name}
+              </h3>
+            </div>
             <p className={typography.body.small}>{COMPANY_INFO.description}</p>
           </div>
 
           {/* Liens rapides */}
-          <div>
+          <div className="h-full ml-10">
             <h4 className={`${typography.weight.semibold} text-white mb-3`}>
               Liens rapides
             </h4>
@@ -32,7 +40,7 @@ export default function Footer() {
           </div>
 
           {/* Contact */}
-          <div>
+          <div className="h-full">
             <h4 className={`${typography.weight.semibold} text-white mb-3`}>
               Contact
             </h4>

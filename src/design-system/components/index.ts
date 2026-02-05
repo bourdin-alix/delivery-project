@@ -20,3 +20,6 @@ export type { InputProps } from './Form/Input';
 
 export { Textarea } from './Form/Textarea';
 export type { TextareaProps } from './Form/Textarea';
+
+export { default as Logo } from './Logo/Logo';
+export type { LogoProps } from './Logo/Logo';

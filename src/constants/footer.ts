@@ -15,7 +15,7 @@ export const FOOTER_CONTACT = {
 };
 
 export const COMPANY_INFO = {
-  name: 'DeliveryPro',
+  name: 'Stanislas Delivery',
   description: 'Votre partenaire de confiance pour tous vos besoins de livraison.',
   year: new Date().getFullYear(),
 };
